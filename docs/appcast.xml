@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
 <channel><title>Домены</title><item>
-<title>Домены 1.2.3</title>
-<sparkle:version>6</sparkle:version>
-<sparkle:shortVersionString>1.2.3</sparkle:shortVersionString>
+<title>Домены 1.2.4</title>
+<sparkle:version>7</sparkle:version>
+<sparkle:shortVersionString>1.2.4</sparkle:shortVersionString>
 <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-<description>1.2.3   Пробное обновление с 1.2.2. Функции проверки доменов не изменились.
+<description>1.2.4   Telegram-уведомления в меню «Домены». Проверка топ-100 в 21:00, 21:15 и 22:00 по Бангкоку.
 </description>
-<enclosure url="https://github.com/folureen/domen-parser/releases/download/v1.2.3/Domains-1.2.3.zip" length="1201533" type="application/octet-stream" sparkle:edSignature="f5IRY5aZoIfu8VpxLqAhgfh+8r1YWRmh0RGDhX/iq+vI1hhATBLiQnikBheY7bVshrfx4bP4zOWVg1HvExWBBw=="/>
+<enclosure url="https://github.com/folureen/domen-parser/releases/download/v1.2.4/Domains-1.2.4.zip" length="1219632" type="application/octet-stream" sparkle:edSignature="kiucPGOh9zjKrPE3KoZXSA5IO3N74c7z7GP5LFCNZVjDwgl94XbZoNghM1KU53QjBGerUI8NloijH9IVuL1IBg=="/>
 </item></channel></rss>
