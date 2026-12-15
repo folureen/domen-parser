@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+<channel><title>Домены</title><item>
+<title>Домены 1.2.2</title>
+<sparkle:version>5</sparkle:version>
+<sparkle:shortVersionString>1.2.2</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+<description>1.2.2   Проверка обновлений вручную и раз в сутки. Проверка цифровой подписи перед установкой.
+</description>
+<enclosure url="https://github.com/folureen/domen-parser/releases/download/v1.2.2/Domains-1.2.2.zip" length="1201492" type="application/octet-stream" sparkle:edSignature="0cVZDfrJaNhn1C4PI/HlT+i/Oe+DQZUAi2paT/IcbmNEIdy46AupoIFAssLO30iQMjL/3M2jBeiila4IpZ+rBQ=="/>
+</item></channel></rss>
